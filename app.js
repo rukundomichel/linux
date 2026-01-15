@@ -9,7 +9,7 @@ dotenv.config();
 const app = express();
 
 app.get('/', (req, res)=>{
-    res.status(200).json({Success: true, Message: "App running successful! Teacher This is done By Ntwari Prince HUGUE"})
+    res.status(200).json({Success: true, Message: "App running successful! Teacher This is done by michel rukundo"})
 })
 
 app.listen(2900, ()=>{
